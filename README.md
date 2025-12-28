@@ -1,15 +1,25 @@
 # ROS 2 Jazzy – Python Publisher & Subscriber
 
-This repository demonstrates a basic **ROS 2 publisher–subscriber** communication
-using Python (`rclpy`) on **Ubuntu 24.04 with ROS 2 Jazzy**.
+This repository demonstrates a **basic ROS 2 publisher–subscriber communication**
+implemented in **Python (`rclpy`)** using **ROS 2 Jazzy** on **Ubuntu 24.04 LTS**.
 
-## Description
-- `talker` node publishes messages on the `chatter` topic
-- `listener` node subscribes to the same topic and logs messages
-- Message type: `std_msgs/String`
+The project illustrates the core ROS 2 concept of **inter-node communication via topics**
+and serves as a foundation for robotics applications involving sensors, actuators,
+and distributed robotic systems.
 
-This project demonstrates the core ROS 2 communication model and
-serves as a foundation for robotics applications involving sensors,
-actuators, and distributed systems.
+---
 
-## Package Structure
+## 📌 Overview
+
+- **Publisher node (`talker`)**
+  - Publishes string messages on the `chatter` topic
+- **Subscriber node (`listener`)**
+  - Subscribes to the `chatter` topic and logs received messages
+- **Message type**
+  - `std_msgs/String`
+
+---
+
+## 📁 Package Structure
+
+
